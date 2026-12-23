@@ -1,0 +1,14 @@
+{
+  "test_years": [
+    2022,
+    2025
+  ],
+  "n_train": 105,
+  "n_test": 63,
+  "mae_model": 0.102,
+  "mae_no_change": 0.407,
+  "mae_same_as_last_year": 0.159,
+  "interval_coverage_80": 0.683,
+  "districts": 21,
+  "skill_vs_best_baseline": 0.358
+}
